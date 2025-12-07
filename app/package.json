@@ -1,5 +1,5 @@
 {
-  "name": "btc-blessed-app",
+  "name": "app",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -9,10 +9,10 @@
     "@testing-library/user-event": "^13.5.0",
     "axios": "^1.13.2",
     "crypto-js": "^4.2.0",
+    "date-fns": "^4.1.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "react-scripts": "5.0.1",
-    "styled-components": "^6.1.19",
     "web-vitals": "^2.1.4"
   },
   "scripts": {

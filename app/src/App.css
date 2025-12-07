@@ -1,0 +1,144 @@
+.App {
+  min-height: 100vh;
+  background-color: #1a2332;
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Header */
+.app-header {
+  text-align: center;
+  padding: 2rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 2rem;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.btc-icon {
+  font-size: 2.5rem;
+  color: #f7931a;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.header-subtitle {
+  font-size: 1rem;
+  color: #9ca3af;
+  margin: 0.5rem 0 1rem 0;
+}
+
+.current-height {
+  font-size: 0.875rem;
+  color: #9ca3af;
+  margin: 0;
+}
+
+.current-height .highlight {
+  color: #5b9dff;
+  font-weight: 600;
+}
+
+/* Loading */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 1rem;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  border-top-color: #5b9dff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-container p {
+  color: #9ca3af;
+  font-size: 1rem;
+}
+
+/* Error */
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.error-message {
+  color: #ef4444;
+  font-size: 1rem;
+  text-align: center;
+  max-width: 600px;
+}
+
+.retry-button {
+  padding: 0.75rem 2rem;
+  background-color: #5b9dff;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.retry-button:hover {
+  background-color: #4a8de8;
+}
+
+/* Main */
+main {
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem 0.5rem;
+  }
+
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .btc-icon {
+    font-size: 2rem;
+  }
+
+  .header-subtitle {
+    font-size: 0.875rem;
+  }
+}

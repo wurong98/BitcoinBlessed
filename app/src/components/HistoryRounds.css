@@ -1,0 +1,147 @@
+.history-rounds-container {
+  margin: 3rem 0;
+}
+
+.history-header {
+  margin-bottom: 1rem;
+}
+
+.history-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.load-history-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.2s;
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+}
+
+.load-history-btn:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.4);
+}
+
+.load-history-btn:active {
+  transform: translateY(0);
+}
+
+.load-history-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.history-rounds-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  color: #1a2332;
+}
+
+.rounds-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.round-item {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1.5rem;
+}
+
+.round-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.round-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.round-number {
+  color: #f7931a;
+  font-size: 1.1rem;
+}
+
+.round-time {
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: normal;
+}
+
+.round-info {
+  font-size: 0.9rem;
+  color: #4b5563;
+  margin-bottom: 1rem;
+}
+
+.round-lucky-numbers {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.mini-ball {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.mini-ball:hover {
+  transform: scale(1.1);
+}
+
+.mini-ball.red {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.mini-ball.blue {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.no-more-data {
+  color: #9ca3af;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #9ca3af;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .history-rounds-card {
+    padding: 1.5rem;
+  }
+}
